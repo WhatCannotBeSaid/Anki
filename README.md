@@ -41,3 +41,7 @@
 
 ---
 *Enjoy learning with a better view!*
+
+## 许可证
+
+原创卡片模板及文档采用 [MITNC-1.0](LICENSE)。这不涉及 Anki 应用本身或第三方材料。
